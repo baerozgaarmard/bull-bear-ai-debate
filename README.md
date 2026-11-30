@@ -24,7 +24,7 @@
 
 ### 🚀 Live demo
 
-**[bull-bear-ai-debate-frontend.vercel.app](https://bull-bear-ai-debate-frontend.vercel.app)** — the UI, hosted on Vercel. The debate engine (FastAPI backend + local Ollama LLM) runs on your machine, so the hosted UI loads but a debate needs the backend — clone the repo and follow **Run it** below.
+**[bull-bear-ai-debate-frontend.vercel.app](https://bull-bear-ai-debate-frontend.vercel.app)** — the UI, hosted on Vercel. The debate engine (FastAPI backend + local Ollama LLM) runs on your machine, so the hosted UI loads but a debate needs the backend — clone the repo and follow **Run it** below. Want the whole app live, not just the UI? The backend needs Ollama running next to it, so it needs a host that can run both (Railway with a Dockerfile, for example) — Vercel's serverless functions can't run either.
 
 ### 📸 Screenshots
 
