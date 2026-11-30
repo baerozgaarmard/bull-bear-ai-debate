@@ -22,6 +22,16 @@
 
 </div>
 
+### 🚀 Live demo
+
+**[bull-bear-ai-debate-frontend.vercel.app](https://bull-bear-ai-debate-frontend.vercel.app)** — the UI, hosted on Vercel. The debate engine (FastAPI backend + local Ollama LLM) runs on your machine, so the hosted UI loads but a debate needs the backend — clone the repo and follow **Run it** below.
+
+### 📸 Screenshots
+
+![Debate setup — pick a ticker and run it](docs/screenshots/home.png)
+
+![TSLA debate result — BEAR wins 26 vs 21, last close $400.00 (2026-11-27)](docs/screenshots/debate-result.png)
+
 ---
 
 ### 👋 About
